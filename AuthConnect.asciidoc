@@ -1,0 +1,13 @@
+**_<?php_**
+**_/*_**
+**_Author: IM_creator's_**
+**_Website: doki-dokichan.tk_**
+**_*/_**
+**_?>_**
+
+**_<?php_**
+**_session_start();_**
+**_if(!isset($_SESSION["username"])){_**
+**_header("Location: login.php");_**
+**_exit(); }_**
+**_?>_**
