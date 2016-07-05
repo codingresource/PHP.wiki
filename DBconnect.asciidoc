@@ -1,0 +1,17 @@
+___<?php___
+___/*___
+___Author: MI_creator's___
+___Website: doki-dokichan.tk___
+___*/___
+___?>___
+
+___<?php___
+___$connection = mysql_connect('localhost', 'root', '');___
+___if (!$connection){___
+    ___die("Database Connection Failed" . mysql_error());___
+___}___
+___$selec__t_db = mysql_select_db('register');___
+___if (!$select_db){___
+    ___die("Database Selection Failed" . mysql_error());___
+___}___
+___?>___
